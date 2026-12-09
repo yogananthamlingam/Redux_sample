@@ -14,6 +14,9 @@ function App() {
       <button onClick={() => dispatch(decrement())}>
         -
       </button>
+      <button onClick={() => dispatch(decrement())}>
+        -
+      </button>
     </>
   )
 }
